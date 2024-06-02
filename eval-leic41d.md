@@ -21,7 +21,7 @@
 * 18:30 - 19:30 - disponível, editar com número de grupo e de alunos. 
 * 19:30 - 20:30 - disponível, editar com número de grupo e de alunos. 
 
-## 2024-06-12, Sexta-feira
+## 2024-06-14, Sexta-feira
 
 * 17:30 - 18:30 - disponível, editar com número de grupo e de alunos.
 * 18:30 - 19:30 - disponível, editar com número de grupo e de alunos. 
