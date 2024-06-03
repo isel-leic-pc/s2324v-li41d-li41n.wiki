@@ -16,7 +16,7 @@
 ## 2024-06-12, Quarta-feira
 
 * 17:30 - 18:30 - G17 - 50457, 50472, 50476
-* 18:30 - 19:30 - disponível, editar com número de grupo e de alunos. 
+* 18:30 - 19:30 - G11 - 47278, 47207. 
 * 19:30 - 20:30 - disponível, editar com número de grupo e de alunos. 
 
 ## 2024-06-14, Sexta-feira
