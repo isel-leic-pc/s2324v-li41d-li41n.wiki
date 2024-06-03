@@ -21,6 +21,6 @@
 
 ## 2024-06-14, Sexta-feira
 
-* 17:30 - 18:30 - disponível, editar com número de grupo e de alunos.
+* 17:30 - 18:30 - G18 - 47236, 50485, 50480
 * 18:30 - 19:30 - disponível, editar com número de grupo e de alunos. 
 * 19:30 - 20:30 - disponível, editar com número de grupo e de alunos. 
