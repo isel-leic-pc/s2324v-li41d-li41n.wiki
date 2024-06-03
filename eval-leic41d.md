@@ -10,7 +10,7 @@
 * 15:00 - 16:00 - G16- 47206, 48305, 49413
 * 16:00 - 17:00 - G07 - 48180, 48338, 48252
 * 17:00 - 18:00 - G03 - 47245, 49367, 50533
-* 18:30 - 19:30 - disponível, editar com número de grupo e de alunos.
+* 18:30 - 19:30 - G15 - 49458, 49503
 * 19:30 - 20:30 - disponível, editar com número de grupo e de alunos.
 
 ## 2024-06-12, Quarta-feira
