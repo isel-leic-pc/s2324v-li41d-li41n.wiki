@@ -4,7 +4,7 @@
 
 * 20:00 - 21:00 - disponível, editar com número de grupo e de alunos.
 * 21:00 - 22:00 - disponível, editar com número de grupo e de alunos.
-* 22:00 - 23:00 - disponível, editar com número de grupo e de alunos.
+* 22:00 - 23:00 - G12, Nº 44794, Nº46147
 
 ## 2024-06-08, Sábado
 
