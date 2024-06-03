@@ -9,7 +9,7 @@
 * 14:00 - 15:00 - G05 - 48285, 48295, 48349.
 * 15:00 - 16:00 - G16- 47206, 48305, 49413
 * 16:00 - 17:00 - G07 - 48180, 48338, 48252
-* 17:00 - 18:00 - disponível, editar com número de grupo e de alunos.
+* 17:00 - 18:00 - G03 - 47245, 49367, 50533
 * 18:30 - 19:30 - disponível, editar com número de grupo e de alunos.
 * 19:30 - 20:30 - disponível, editar com número de grupo e de alunos.
 
