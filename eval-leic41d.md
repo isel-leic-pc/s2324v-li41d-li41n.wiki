@@ -5,7 +5,7 @@
 * 09:00 - 10:00 - disponível, editar com número de grupo e de alunos.
 * 10:00 - 11:00 - disponível, G02 - 50521, 50536, 50553.
 * 11:00 - 12:00 - G08 - 50464, 50526, 50528
-* 12:00 - 13:00 - disponível, editar com número de grupo e de alunos.
+* 12:00 - 13:00 - G01 - 50539, 50554, 50565
 * 14:00 - 15:00 - disponível, editar com número de grupo e de alunos.
 * 15:00 - 16:00 - disponível, editar com número de grupo e de alunos.
 * 16:00 - 17:00 - G07 - 48180
