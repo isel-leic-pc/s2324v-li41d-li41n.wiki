@@ -12,7 +12,7 @@
 * 11:00 - 12:00 - G01, 46974, 40911.
 * 12:00 - 13:00 - disponível, editar com número de grupo e de alunos.
 * 14:00 - 15:00 - disponível, editar com número de grupo e de alunos.
-* 15:00 - 16:00 - disponível, editar com número de grupo e de alunos.
+* 15:00 - 16:00 - G8, Nº 47208 , Nº 47183, Nº47260.
 * 16:00 - 17:00 - disponível, editar com número de grupo e de alunos.
 
 
