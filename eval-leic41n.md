@@ -19,7 +19,7 @@
 ## 2024-06-15, Sábado
 
 * 09:00 - 10:00 - disponível, editar com número de grupo e de alunos.
-* 10:00 - 11:00 - disponível, editar com número de grupo e de alunos.
+* 10:00 - 11:00 - G11, 37316
 * 11:00 - 12:00 - disponível, editar com número de grupo e de alunos.
 * 12:00 - 13:00 - disponível, editar com número de grupo e de alunos.
 * 14:00 - 15:00 - disponível, editar com número de grupo e de alunos.
