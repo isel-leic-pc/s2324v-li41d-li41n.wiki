@@ -3,7 +3,7 @@
 ## 2024-06-11, Terça-feira
 
 * 09:00 - 10:00 - disponível, editar com número de grupo e de alunos.
-* 10:00 - 11:00 - disponível, G04.
+* 10:00 - 11:00 - disponível, G04 - 50521, 50536, 50553.
 * 11:00 - 12:00 - disponível, editar com número de grupo e de alunos.
 * 12:00 - 13:00 - disponível, editar com número de grupo e de alunos.
 * 14:00 - 15:00 - disponível, editar com número de grupo e de alunos.
