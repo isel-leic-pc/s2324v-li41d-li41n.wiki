@@ -25,7 +25,7 @@
 * 09:00 - 10:00 - disponível, editar com número de grupo e de alunos.
 * 10:00 - 11:00 - G15, 43594.
 * 11:00 - 12:00 - G13, 43583, 43540.
-* 12:00 - 13:00 - disponível, editar com número de grupo e de alunos.
+* 12:00 - 13:00 - G17, 47813, Eduardo …
 * 14:00 - 15:00 - G11, 37316
 * 15:00 - 16:00 - G05, 45828, 46372, 48062
 * 16:00 - 17:00 - G03, 49214, 49217, 49226
