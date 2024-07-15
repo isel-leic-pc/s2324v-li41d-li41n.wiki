@@ -25,3 +25,9 @@
 * 18:30 - 19:30 - G10 - 50484, 50491, 50495 
 * 19:30 - 20:30 - G12 - 48863
 * 20:30 - 21:30 - G01 - 50539, 50554, 50565
+
+## 2024-07-16, Terça-feira
+
+* 16:00-16:45 - disponível, editar com número de grupo e de aluno.
+* 16:45-17:30 - disponível, editar com número de grupo e de aluno.
+* 17:30-18:15 - disponível, editar com número de grupo e de aluno.
