@@ -29,3 +29,10 @@
 * 14:00 - 15:00 - G11, 37316
 * 15:00 - 16:00 - G05, 45828, 46372, 48062
 * 16:00 - 17:00 - G03, 49214, 49217, 49226
+
+## 2024-07-16, Terça-feira
+
+* 18:30-19:00 - disponível, editar com número de grupo e de aluno.
+* 19:00-19:30 - disponível, editar com número de grupo e de aluno.
+* 19:30-20:00 - disponível, editar com número de grupo e de aluno.
+* 20:00-20:30 - disponível, editar com número de grupo e de aluno.
