@@ -28,6 +28,5 @@
 
 ## 2024-07-16, Terça-feira
 
-* 16:00-16:45 - disponível, editar com número de grupo e de aluno.
 * 16:45-17:30 - disponível, editar com número de grupo e de aluno.
 * 17:30-18:15 - disponível, editar com número de grupo e de aluno.
